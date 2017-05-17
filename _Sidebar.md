@@ -1,3 +1,5 @@
+[__Aldaron's Device Interface__](https://github.com/plopgrizzly/adi/wiki)
+
 # adi_screen
 
-[tutorial 1](https://github.com/plopgrizzly/adi/wiki/screen)
+[__Tutorial 1: Open A Window__](https://github.com/plopgrizzly/adi/wiki/adi_screen-tutorial-1:-Open-A-Window)
