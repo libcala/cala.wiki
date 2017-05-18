@@ -10,3 +10,4 @@
 ### [__Tutorial 4: Transforms__](https://github.com/plopgrizzly/adi/wiki/adi_screen-tutorial-4:-Transforms)
 ### [__Tutorial 5: Styles From Images__](https://github.com/plopgrizzly/adi/wiki/adi_screen-tutorial-5:-Styles-From-Images)
 ### [__Tutorial 6: User Input__](https://github.com/plopgrizzly/adi/wiki/adi_screen-tutorial-6:-User-Input)
+### [__Tutorial 7: GUI__](https://github.com/plopgrizzly/adi/wiki/adi_screen-tutorial-7:-GUI)
