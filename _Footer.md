@@ -1,1 +1,1 @@
-![SIYO](https://free.plopgrizzly.com/siyo/banner.svg)
+These tutorial pages are very much WIP.
