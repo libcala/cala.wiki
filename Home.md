@@ -1,5 +1,5 @@
-Welcome to the Aldaron's Device Interface wiki!
+Welcome to the Cala wiki!
 
-![ADI](https://github.com/plopgrizzly/adi/blob/master/docs/adi.png?raw=true)
+![ADI](https://libcala.github.io/logo.svg)
 
-Aldaron's Device Interface is a library for making video games and computer applications, with a simple API.
+Cala is a library for making portable video games and computer applications, with a simple API.
